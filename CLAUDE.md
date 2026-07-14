@@ -69,6 +69,15 @@ pro racional da escolha original.
   agregada — o argumento central do case study é a taxa de alucinação
   (100%→0%), não a acurácia absoluta.
 
+- 2026-07-14 — README reestruturado pra ler como case study de verdade, não
+  relatório técnico: TL;DR com o número-manchete (100%→0% de alucinação) logo
+  no topo, antes do parágrafo de contexto/disclaimer — pedido do usuário
+  depois de comparar com pesquisa sobre como portfólios de IA/dados que
+  convertem bem se estruturam (mesmo racional aplicado aos cards de
+  `src/data/projetos.js` no site). Nenhum número mudou, só a ordem/ênfase;
+  seções de achado honesto mantidas na íntegra (são o diferencial real).
+  Adicionado rodapé cruzando com os outros 2 case studies + contato real.
+
 ## Pendências / dívidas conhecidas
 
 - Ponto de extensão documentado: trocar o gerador extrativo por LLM real é
