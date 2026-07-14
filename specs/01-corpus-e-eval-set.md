@@ -1,27 +1,33 @@
-# Spec funcional — Corpus sintético e eval set
+# Spec funcional — Corpus e eval set reais
 
-**Módulo:** `src/corpus.py`, `src/eval_set.py`
+**Módulo:** `src/real_corpus.py`
 
-## `corpus.py`
+## `build_corpus()`
 
-- Gera ~40 documentos curtos (2-4 frases), simulando políticas internas de
-  uma empresa fictícia, em 4 categorias: RH, TI, Financeiro, Operações.
-- Cada documento tem `id`, `categoria`, `texto`, e os fatos embutidos são
-  determinísticos (seed fixa) — nada de Faker aleatório sem controle, porque
-  o eval set depende de saber exatamente qual fato está em qual documento.
-- Retorna `list[Document]`.
+- Filtra o dataset real "Customer Support on Twitter" (ver `data/README.md`)
+  pra respostas da marca `AmazonHelp` que sejam substantivas (>= 60
+  caracteres) e deduplicadas por texto (evita corpus cheio de resposta
+  genérica repetida)
+- Determinístico dado o arquivo de dados fixo: ordenado por `tweet_id`, sem
+  amostragem aleatória
+- Retorna `list[Document]` (mesma forma que a versão sintética anterior —
+  `id`, `categoria`, `texto`)
 
-## `eval_set.py`
+## `build_eval_set()`
 
-- ~30 perguntas respondíveis: pergunta gerada a partir de um fato conhecido
-  de um documento específico (`doc_id` de suporte), com a resposta esperada
-  extraída do mesmo texto.
-- ~10 perguntas-armadilha: pergunta sobre um fato plausível mas que não
-  existe em nenhum documento do corpus (ex: pergunta sobre política de
-  home office quando o corpus não tem nenhum documento sobre isso).
+- 30 perguntas respondíveis: a pergunta REAL do cliente que gerou cada
+  resposta do corpus (via `in_response_to_tweet_id`), com a resposta real
+  como gabarito
+- 10 perguntas-armadilha: perguntas reais de clientes endereçadas à marca
+  `AppleSupport` (não `AmazonHelp`) — real, não fato inventado
 - Cada item: `{ pergunta, respondivel: bool, doc_id_esperado: str | None, resposta_esperada: str | None }`
 
 ## Critério de aceite
 
-- [ ] Determinístico: rodar duas vezes com a mesma seed produz o mesmo corpus/eval_set
-- [ ] Nenhuma pergunta-armadilha tem coincidência textual forte com um documento real (checado por similaridade máxima abaixo de um limiar no teste)
+- [ ] Determinístico: rodar duas vezes sobre o mesmo arquivo de dados
+      produz o mesmo corpus/eval_set, texto a texto
+- [ ] Nenhum documento duplicado no corpus
+- [ ] Nenhuma pergunta-armadilha tem coincidência textual forte com um
+      documento do corpus (checado por similaridade TF-IDF máxima abaixo de
+      um limiar no teste)
+- [ ] Todo `doc_id_esperado` de pergunta respondível existe de fato no corpus

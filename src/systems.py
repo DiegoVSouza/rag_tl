@@ -2,7 +2,7 @@
 espera (ver specs/00-arquitetura.md — "Contrato do harness")."""
 from __future__ import annotations
 
-from .corpus import Document
+from .real_corpus import Document
 from .generator import Answer, ExtractiveGenerator, NaiveGenerator
 from .retriever import EngineeredRetriever, NaiveRetriever, RetrievedChunk
 

@@ -8,8 +8,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 from src import eval_harness as eh
-from src.corpus import Document
-from src.eval_set import EvalItem
+from src.real_corpus import Document, EvalItem
 from src.generator import ABSTENTION_MESSAGE, Answer
 from src.retriever import RetrievedChunk
 

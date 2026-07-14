@@ -1,6 +1,7 @@
-"""Orquestra a execução real do case study: gera corpus + eval set, roda os
-dois sistemas (naive, engineered) pelo harness, imprime tabela comparativa e
-salva resultado bruto em results/eval_<timestamp>.json.
+"""Orquestra a execução real do case study: carrega o corpus + eval set
+REAIS (conversas de suporte reais no Twitter, ver src/real_corpus.py), roda
+os dois sistemas (naive, engineered) pelo harness, imprime tabela
+comparativa e salva resultado bruto em results/eval_<timestamp>.json.
 """
 from __future__ import annotations
 
@@ -11,9 +12,8 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-from src.corpus import build_corpus
 from src.eval_harness import RagTrustHarness
-from src.eval_set import build_eval_set
+from src.real_corpus import build_corpus, build_eval_set
 from src.systems import EngineeredSystem, NaiveSystem
 
 RESULTS_DIR = Path(__file__).resolve().parent.parent / "results"

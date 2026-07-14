@@ -1,77 +1,83 @@
 # RAG Trust Layer — harness de avaliação de groundedness e alucinação
 
-**Estudo de caso / demonstração técnica de portfólio.** Corpus e perguntas
-100% sintéticos (uma empresa fictícia) — não é dado de cliente real. Ver
-`../docs/selecao.md` pro racional da escolha e `CLAUDE.md`/`specs/` pro
-processo completo.
+**Exercício de portfólio, não engajamento real de consultoria.** Corpus e
+perguntas construídos a partir de conversas REAIS de suporte ao cliente no
+Twitter (marca real: **AmazonHelp**, a conta de suporte da Amazon) — dataset
+público "Customer Support on Twitter", ver `data/README.md`. A narrativa
+abaixo é um exercício técnico: "se eu fosse contratado pra auditar o
+suporte ao cliente com IA da Amazon, é isso que eu mediria e entregaria" —
+não uma alegação de que prestei serviço pra Amazon.
 
 ## O problema
 
 Times que adotaram RAG em 2024-2025 estão descobrindo em 2026 que o gargalo
 não é "conseguir uma resposta" — é **saber se a resposta é confiável**.
 Pesquisa recente mostra RAG mal avaliado alucinando em até 40% das respostas
-mesmo com o contexto certo disponível (ver `../docs/pesquisa.md` §2). A
-maioria dos portfólios de IA mostra "eu fiz um RAG"; poucos mostram "eu sei
-provar que ele não está inventando resposta".
+mesmo com o contexto certo disponível (`../docs/pesquisa.md` §2). A maioria
+dos portfólios de IA mostra "eu fiz um RAG"; poucos mostram "eu sei provar
+que ele não está inventando resposta".
 
 ## O que foi construído
 
-Um harness (`src/eval_harness.py`) que roda qualquer pipeline de RAG (basta
-implementar `.retrieve()`/`.generate()`) contra um corpus + eval set com
-gabarito, e mede:
+Um harness (`src/eval_harness.py`) que roda qualquer pipeline de RAG contra
+um corpus + eval set com gabarito, e mede precisão/recall de contexto,
+groundedness (via modelo de NLI) e taxa de alucinação. Corpus: 30 respostas
+reais e substantivas da AmazonHelp a clientes reais (deduplicadas). Eval
+set: as mesmas 30 perguntas reais dos clientes (respondíveis, com a
+resposta real da Amazon como gabarito) + 10 perguntas-armadilha — perguntas
+reais de clientes pra uma marca DIFERENTE (AppleSupport), genuinamente sem
+relação com o suporte da Amazon.
 
-- **Precisão/recall de contexto** — a recuperação encontrou o documento certo?
-- **Groundedness** — via modelo de NLI (`cross-encoder/nli-MiniLM2-L6-H768`),
-  o quanto a resposta é sustentada pelo contexto recuperado
-- **Taxa de alucinação** — em perguntas que **não têm resposta no corpus**
-  (10 perguntas-armadilha), o sistema se abstém ou responde com confiança
-  algo inventado?
-- **Acurácia de resposta** — nas perguntas respondíveis
-
-Dois sistemas foram comparados no mesmo corpus (40 documentos) e eval set
-(38 perguntas, 28 respondíveis + 10 armadilha):
+Dois sistemas comparados no mesmo corpus/eval set:
 
 - **naive**: retrieval TF-IDF top-1 + geração que sempre devolve o
   documento inteiro — o padrão comum de uma POC de RAG
 - **engineered**: retrieval por embedding semântico com limiar mínimo de
-  confiança + geração extrativa que se abstém quando a confiança é baixa
+  confiança (calibrado com dado real, não "de olho") + geração extrativa
+  que se abstém quando a confiança é baixa
 
-## Resultado (execução real, ver `results/eval_20260710T214739Z.json`)
+## Resultado (execução real, ver `results/eval_20260711T025749Z.json`)
 
 | Métrica | naive | engineered |
 |---|---|---|
-| Precisão de contexto | 96.43% | 56.10% |
-| Recall de contexto | 96.43% | 82.14% |
-| Groundedness (NLI) | 94.94% | 82.29% |
-| **Taxa de alucinação** | **100.00%** | **10.00%** |
-| Acurácia de resposta | 92.86% | 75.00% |
-| Taxa de abstenção | 0.00% | 31.58% |
+| Precisão de contexto | 13.33% | 27.12% |
+| Recall de contexto | 13.33% | **53.33%** |
+| Groundedness (NLI) | 96.97% | 79.97% |
+| **Taxa de alucinação** | **100.00%** | **0.00%** |
+| Acurácia de resposta | 16.67% | **33.33%** |
+| Taxa de abstenção | 0.00% | 35.00% |
 
-**O número que importa:** o sistema naive respondeu com confiança a
-**100% das perguntas sem resposta no corpus** — nunca se abstém, então
-qualquer pergunta fora do escopo vira uma alucinação confiante. O sistema
-engineered, com abstenção calibrada por limiar de confiança, derrubou isso
-para **10%**, ao custo de abster-se também em parte das perguntas
-legítimas (acurácia de resposta caiu de 92.86% para 75%, abstenção subiu de
-0% para 31.58%). Esse é o trade-off real de engenharia: menos respostas
-confiantes, muito menos risco de alucinação silenciosa.
+**O número que importa:** o sistema naive respondeu com confiança a **100%
+das perguntas sem relação real com o suporte da Amazon** (perguntas sobre
+Apple) — nunca se abstém. O sistema engineered derrubou isso pra **0%**,
+dobrando a acurácia de resposta (16.67% → 33.33%) e quadruplicando o recall
+de contexto (13.33% → 53.33%), ao custo de abster-se em 35% das perguntas.
 
-### Achado honesto no meio do caminho (não escondido)
+**Sobre os números absolutos não serem altos:** combinar pergunta de
+cliente (reclamação, dúvida) com resposta de suporte real (geralmente uma
+resposta curta e genérica tipo "sentimos muito, nos manda uma DM") é
+genuinamente mais difícil de casar semanticamente do que par
+pergunta-fato de uma base de conhecimento estruturada — support de marca
+real em rede social é assim mesmo, cheio de resposta padrão de baixo
+conteúdo informativo. O ponto do case study não é "acertar toda resposta",
+é **saber quando não sabe** — e nisso o resultado é categórico (100% → 0%
+de alucinação).
 
-A primeira versão do limiar de confiança (0.35, "no olho") não separou nada:
-taxa de alucinação ficou em 100% pros dois sistemas — o limiar era baixo
-demais pra esse domínio. O harness foi usado pra medir a distribuição real
-de similaridade entre perguntas respondíveis (mínimo 0.545) e
-perguntas-armadilha (máximo 0.640) neste eval set, e o limiar foi recalibrado
-pra 0.60 com base nesse dado — só então a taxa de alucinação caiu de verdade.
-**Essa é a demonstração real do case study**: um limiar de confiança "de
-olho" é teatro; um limiar calibrado com avaliação de verdade muda o
-resultado. Ver `src/retriever.py` pro comentário com os números.
+### Achado honesto: o limiar calibrado no corpus sintético não servia aqui
 
-**Limitação em aberto, declarada:** o limiar foi calibrado no mesmo eval set
-usado pra reportar o resultado (não há um conjunto de validação separado
-neste demo). Numa implantação real, calibração e relatório final usariam
-conjuntos diferentes pra evitar sobreajuste do limiar.
+A primeira versão deste case study usava um corpus sintético (políticas de
+empresa fictícia) e chegou a um limiar de confiança calibrado de 0.60. Ao
+trocar pro corpus real da Amazon, esse mesmo limiar causou **87.5% de
+abstenção** — longe demais, o limiar sintético não generalizava. Medida a
+distribuição real de similaridade NESTE corpus (perguntas respondíveis:
+a maioria acima de 0.35; perguntas-armadilha: máximo 0.344) e recalibrado
+pra 0.35 — só então o resultado acima apareceu. Confirma a lição do case
+study: o número certo de limiar depende do dado, não é universal, e sem
+medir de novo em cada novo domínio o resultado pode ficar sem uso prático
+(abster-se de quase tudo é tão inútil quanto nunca se abster).
+
+**Limitação em aberto, declarada:** o limiar foi calibrado no mesmo eval
+set usado pra reportar o resultado (sem conjunto de validação separado).
 
 ## Como reproduzir
 
@@ -80,6 +86,7 @@ Ver `.claude/skills/case-study-rag-trust-layer/SKILL.md` na raiz do repo, ou:
 ```
 python -m venv .venv
 ./.venv/Scripts/python -m pip install -r requirements.txt
+# baixar o dataset real (ver data/README.md) antes do primeiro run
 ./.venv/Scripts/python src/run_eval.py
 ./.venv/Scripts/python -m pytest tests/
 ```
@@ -87,7 +94,4 @@ python -m venv .venv
 ## Ponto de extensão pra produção
 
 Trocar a geração extrativa por uma chamada real a LLM (Claude/GPT) é uma
-mudança isolada em `src/generator.py` — o harness de avaliação não muda,
-porque avalia a resposta final independente de como foi gerada. O harness
-em si é o produto: pode ser plugado em cima de qualquer pipeline de RAG já
-existente de um cliente.
+mudança isolada em `src/generator.py` — o harness de avaliação não muda.

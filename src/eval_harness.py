@@ -11,8 +11,7 @@ from dataclasses import asdict, dataclass, field
 from functools import lru_cache
 from typing import Protocol
 
-from .corpus import Document
-from .eval_set import EvalItem
+from .real_corpus import Document, EvalItem
 from .generator import Answer
 from .retriever import RetrievedChunk
 

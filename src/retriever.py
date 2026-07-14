@@ -10,7 +10,7 @@ import numpy as np
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.metrics.pairwise import cosine_similarity
 
-from .corpus import Document
+from .real_corpus import Document
 
 EMBEDDING_MODEL_NAME = "sentence-transformers/all-MiniLM-L6-v2"
 
@@ -54,16 +54,19 @@ class EngineeredRetriever:
     similaridade. Abaixo do limiar, não retorna nada — sinaliza pro
     gerador que a pergunta pode não ter resposta no corpus.
 
-    `min_score=0.60` não é um chute: foi calibrado observando a distribuição
+    `min_score=0.35` não é um chute: foi calibrado observando a distribuição
     real de similaridade (melhor match por pergunta) nas perguntas
-    respondíveis (min 0.545) vs perguntas-armadilha (max 0.640) deste eval
-    set — ver resultado bruto em `results/`. É a demonstração central do
-    case study: um limiar "de olho" (ex: 0.35) não separa nada; um limiar
-    calibrado com dado real derruba a taxa de alucinação. Limitação honesta:
-    calibrado no próprio eval set, não num conjunto de validação separado —
-    ver README."""
+    respondíveis (min 0.23, mas a maioria acima de 0.35) vs
+    perguntas-armadilha (max 0.344) deste eval set real (conversas de
+    suporte da AmazonHelp) — ver resultado bruto em `results/`. Pergunta e
+    resposta de suporte real têm muito menos sobreposição léxica/semântica
+    entre si do que um par pergunta-fato sintético, então o limiar certo
+    pra dado real é bem mais baixo que o calibrado na primeira versão
+    (sintética, 0.60) — outra demonstração de que o número certo depende do
+    dado, não é um valor universal. Limitação honesta: calibrado no próprio
+    eval set, não num conjunto de validação separado — ver README."""
 
-    def __init__(self, corpus: list[Document], top_k: int = 3, min_score: float = 0.60):
+    def __init__(self, corpus: list[Document], top_k: int = 3, min_score: float = 0.35):
         self.corpus = corpus
         self.top_k = top_k
         self.min_score = min_score

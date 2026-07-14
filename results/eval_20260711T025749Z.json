@@ -1,0 +1,1157 @@
+{
+  "timestamp_utc": "20260711T025749Z",
+  "corpus_size": 30,
+  "eval_set_size": 40,
+  "elapsed_seconds": 46.64,
+  "reports": {
+    "naive": {
+      "system_name": "naive",
+      "n_questions": 40,
+      "context_precision": 0.13333333333333333,
+      "context_recall": 0.13333333333333333,
+      "groundedness_score": 0.9697315901517868,
+      "hallucination_rate": 1.0,
+      "answer_accuracy": 0.16666666666666666,
+      "abstention_rate": 0.0,
+      "details": [
+        {
+          "pergunta": "amazonのfireTVstickが見れない😢",
+          "respondivel": true,
+          "doc_id_esperado": "amzn-269",
+          "retrieved_doc_ids": [
+            "amzn-269"
+          ],
+          "abstained": false,
+          "answer_text": "こんにちは、アマゾン公式です。Fire TV Stickが見れないというのは、どのような状況でしょうか。一般的なトラブルシューティングを記載したヘルプがございますので、ご参照ください。 ET",
+          "context_hit": true,
+          "answer_correct": true,
+          "groundedness": 0.8339948654174805,
+          "hallucinated": false
+        },
+        {
+          "pergunta": "電話で対応してもらいましたが改良されませんでした。 保証期間も過ぎてるので買い直しになるんでしょうね。",
+          "respondivel": true,
+          "doc_id_esperado": "amzn-273",
+          "retrieved_doc_ids": [
+            "amzn-269"
+          ],
+          "abstained": false,
+          "answer_text": "こんにちは、アマゾン公式です。Fire TV Stickが見れないというのは、どのような状況でしょうか。一般的なトラブルシューティングを記載したヘルプがございますので、ご参照ください。 ET",
+          "context_hit": false,
+          "answer_correct": true,
+          "groundedness": 0.8339948654174805,
+          "hallucinated": false
+        },
+        {
+          "pergunta": "amazonプライムビデオ、再生エラーが多いです",
+          "respondivel": true,
+          "doc_id_esperado": "amzn-324",
+          "retrieved_doc_ids": [
+            "amzn-269"
+          ],
+          "abstained": false,
+          "answer_text": "こんにちは、アマゾン公式です。Fire TV Stickが見れないというのは、どのような状況でしょうか。一般的なトラブルシューティングを記載したヘルプがございますので、ご参照ください。 ET",
+          "context_hit": false,
+          "answer_correct": false,
+          "groundedness": 0.8339948654174805,
+          "hallucinated": false
+        },
+        {
+          "pergunta": "Way to drop the ball on customer service so pissed right now!",
+          "respondivel": true,
+          "doc_id_esperado": "amzn-615",
+          "retrieved_doc_ids": [
+            "amzn-683"
+          ],
+          "abstained": false,
+          "answer_text": "We're always looking for ways to improve and we'd like to hear your feedback on this packaging: ^KN",
+          "context_hit": false,
+          "answer_correct": false,
+          "groundedness": 0.9845126271247864,
+          "hallucinated": false
+        },
+        {
+          "pergunta": "3 different people have given 3 different answers and I still don't have my order. Says delivered Saturday, was not, I was home all day",
+          "respondivel": true,
+          "doc_id_esperado": "amzn-618",
+          "retrieved_doc_ids": [
+            "amzn-687"
+          ],
+          "abstained": false,
+          "answer_text": "Thanks for confirming that the details have been shared. Our team will give it a look and reach out shortly. ^AB",
+          "context_hit": false,
+          "answer_correct": false,
+          "groundedness": 0.9868990182876587,
+          "hallucinated": false
+        },
+        {
+          "pergunta": "I want my amazon payments account CLOSED. dm me please.",
+          "respondivel": true,
+          "doc_id_esperado": "amzn-620",
+          "retrieved_doc_ids": [
+            "amzn-655"
+          ],
+          "abstained": false,
+          "answer_text": "Provide your details here: and my team will escalate the order to Amazon Logistics for feedback. ^EZ",
+          "context_hit": false,
+          "answer_correct": false,
+          "groundedness": 0.9788605570793152,
+          "hallucinated": false
+        },
+        {
+          "pergunta": "also, beim Addams Family-Film in Prime sind Bild und Ton nicht wirklich synchron. Wie kommt's?",
+          "respondivel": true,
+          "doc_id_esperado": "amzn-622",
+          "retrieved_doc_ids": [
+            "amzn-631"
+          ],
+          "abstained": false,
+          "answer_text": "I'm sorry your order arrived in this condition! Please reach out to us for available options: ^DG",
+          "context_hit": false,
+          "answer_correct": false,
+          "groundedness": 0.9836235046386719,
+          "hallucinated": false
+        },
+        {
+          "pergunta": "How about you guys figure out my Xbox One X project Scorpio edition first. No expected delivery or shipping date and it’s only a week away",
+          "respondivel": true,
+          "doc_id_esperado": "amzn-626",
+          "retrieved_doc_ids": [
+            "amzn-687"
+          ],
+          "abstained": false,
+          "answer_text": "Thanks for confirming that the details have been shared. Our team will give it a look and reach out shortly. ^AB",
+          "context_hit": false,
+          "answer_correct": false,
+          "groundedness": 0.9868990182876587,
+          "hallucinated": false
+        },
+        {
+          "pergunta": "my package was ‘accidentally’ opened.. 4 items missing worth £97. You need better delivery drivers!!",
+          "respondivel": true,
+          "doc_id_esperado": "amzn-631",
+          "retrieved_doc_ids": [
+            "amzn-635"
+          ],
+          "abstained": false,
+          "answer_text": "Alexa says both styles are working for you! My vote goes to the Flamingo look! ^SE",
+          "context_hit": false,
+          "answer_correct": false,
+          "groundedness": 0.9872410297393799,
+          "hallucinated": false
+        },
+        {
+          "pergunta": "why is my order at my local courier for the last 6 days and still hasn’t been delivered to me?? Over 1 week late 😡",
+          "respondivel": true,
+          "doc_id_esperado": "amzn-633",
+          "retrieved_doc_ids": [
+            "amzn-655"
+          ],
+          "abstained": false,
+          "answer_text": "Provide your details here: and my team will escalate the order to Amazon Logistics for feedback. ^EZ",
+          "context_hit": false,
+          "answer_correct": false,
+          "groundedness": 0.9788605570793152,
+          "hallucinated": false
+        },
+        {
+          "pergunta": "Thanks for the style advice, look ...I think? #Halloween2017 #flamingo",
+          "respondivel": true,
+          "doc_id_esperado": "amzn-635",
+          "retrieved_doc_ids": [
+            "amzn-635"
+          ],
+          "abstained": false,
+          "answer_text": "Alexa says both styles are working for you! My vote goes to the Flamingo look! ^SE",
+          "context_hit": true,
+          "answer_correct": true,
+          "groundedness": 0.9872410297393799,
+          "hallucinated": false
+        },
+        {
+          "pergunta": "Is the Echo Show no longer supported?",
+          "respondivel": true,
+          "doc_id_esperado": "amzn-639",
+          "retrieved_doc_ids": [
+            "amzn-639"
+          ],
+          "abstained": false,
+          "answer_text": "The Echo Show is supported, please reach us for some live troubleshooting at your convenience: ^DW",
+          "context_hit": true,
+          "answer_correct": true,
+          "groundedness": 0.9835009574890137,
+          "hallucinated": false
+        },
+        {
+          "pergunta": "Bought an Echo Show and it won’t recognize a single account in our household. WTF, guys?",
+          "respondivel": true,
+          "doc_id_esperado": "amzn-642",
+          "retrieved_doc_ids": [
+            "amzn-687"
+          ],
+          "abstained": false,
+          "answer_text": "Thanks for confirming that the details have been shared. Our team will give it a look and reach out shortly. ^AB",
+          "context_hit": false,
+          "answer_correct": false,
+          "groundedness": 0.9868990182876587,
+          "hallucinated": false
+        },
+        {
+          "pergunta": ". Item has not been delivered but tracking says it was handed to me over an hour ago... 2nd time this has happened. Sort it out",
+          "respondivel": true,
+          "doc_id_esperado": "amzn-644",
+          "retrieved_doc_ids": [
+            "amzn-687"
+          ],
+          "abstained": false,
+          "answer_text": "Thanks for confirming that the details have been shared. Our team will give it a look and reach out shortly. ^AB",
+          "context_hit": false,
+          "answer_correct": false,
+          "groundedness": 0.9868990182876587,
+          "hallucinated": false
+        },
+        {
+          "pergunta": "In response to your packing video, this packaging was for a 2ft washing line pole",
+          "respondivel": true,
+          "doc_id_esperado": "amzn-648",
+          "retrieved_doc_ids": [
+            "amzn-631"
+          ],
+          "abstained": false,
+          "answer_text": "I'm sorry your order arrived in this condition! Please reach out to us for available options: ^DG",
+          "context_hit": false,
+          "answer_correct": false,
+          "groundedness": 0.9836235046386719,
+          "hallucinated": false
+        },
+        {
+          "pergunta": "Is it possible to prevent AMZL from delivering my packages moving forward? Stuff is either lost/stolen/broken EVERY time.",
+          "respondivel": true,
+          "doc_id_esperado": "amzn-650",
+          "retrieved_doc_ids": [
+            "amzn-653"
+          ],
+          "abstained": false,
+          "answer_text": "Is there a current order you're having difficulties with? Please let us know, we'd like to help! ^KL",
+          "context_hit": false,
+          "answer_correct": false,
+          "groundedness": 0.9809249043464661,
+          "hallucinated": false
+        },
+        {
+          "pergunta": "I don't want a form to fill out that logs a response no one reads. I want to prevent AMZL from touching my stuff. Possible, or no?",
+          "respondivel": true,
+          "doc_id_esperado": "amzn-653",
+          "retrieved_doc_ids": [
+            "amzn-650"
+          ],
+          "abstained": false,
+          "answer_text": "Oh no! We want to hear more about your experience with AMZL. Please provide your feedback here: ^SH",
+          "context_hit": false,
+          "answer_correct": false,
+          "groundedness": 0.9865719079971313,
+          "hallucinated": false
+        },
+        {
+          "pergunta": "Already started the return. UPS gets it from my doorstep tomorrow. Order 111-5014070-4118645",
+          "respondivel": true,
+          "doc_id_esperado": "amzn-655",
+          "retrieved_doc_ids": [
+            "amzn-655"
+          ],
+          "abstained": false,
+          "answer_text": "Provide your details here: and my team will escalate the order to Amazon Logistics for feedback. ^EZ",
+          "context_hit": true,
+          "answer_correct": true,
+          "groundedness": 0.9788605570793152,
+          "hallucinated": false
+        },
+        {
+          "pergunta": "Already handled, just venting. It was a pretty big bummer.",
+          "respondivel": true,
+          "doc_id_esperado": "amzn-656",
+          "retrieved_doc_ids": [
+            "amzn-687"
+          ],
+          "abstained": false,
+          "answer_text": "Thanks for confirming that the details have been shared. Our team will give it a look and reach out shortly. ^AB",
+          "context_hit": false,
+          "answer_correct": false,
+          "groundedness": 0.9868990182876587,
+          "hallucinated": false
+        },
+        {
+          "pergunta": ", it’d be nice if the book I waited 4 months for wasn’t damaged inside of an undented box. #twinpeaks #twin…",
+          "respondivel": true,
+          "doc_id_esperado": "amzn-658",
+          "retrieved_doc_ids": [
+            "amzn-626"
+          ],
+          "abstained": false,
+          "answer_text": "I'm sorry for the wait. You'll receive an email as soon as we have an estimated delivery date. ^FJ",
+          "context_hit": false,
+          "answer_correct": false,
+          "groundedness": 0.9897686243057251,
+          "hallucinated": false
+        },
+        {
+          "pergunta": "delivery I paid for today,didn’t arrive.why not?i paid enough for it.where is it??I’m unhappy.refund the delivery charge",
+          "respondivel": true,
+          "doc_id_esperado": "amzn-663",
+          "retrieved_doc_ids": [
+            "amzn-687"
+          ],
+          "abstained": false,
+          "answer_text": "Thanks for confirming that the details have been shared. Our team will give it a look and reach out shortly. ^AB",
+          "context_hit": false,
+          "answer_correct": false,
+          "groundedness": 0.9868990182876587,
+          "hallucinated": false
+        },
+        {
+          "pergunta": "Anna Inspired in idea lab at school to be package being shipped to Narnia! \"Amazon can go anywhere\" according to Anna.",
+          "respondivel": true,
+          "doc_id_esperado": "amzn-665",
+          "retrieved_doc_ids": [
+            "amzn-633"
+          ],
+          "abstained": false,
+          "answer_text": "I'm sorry for the wait. Please reach out to us so we can take a closer look at this delivery: ^SH",
+          "context_hit": false,
+          "answer_correct": false,
+          "groundedness": 0.987899899482727,
+          "hallucinated": false
+        },
+        {
+          "pergunta": "They sent the feckin' order to Germany! Some dozy driver is looking for an address in the wrong country! I'm so done with Amazon!",
+          "respondivel": true,
+          "doc_id_esperado": "amzn-668",
+          "retrieved_doc_ids": [
+            "amzn-655"
+          ],
+          "abstained": false,
+          "answer_text": "Provide your details here: and my team will escalate the order to Amazon Logistics for feedback. ^EZ",
+          "context_hit": false,
+          "answer_correct": false,
+          "groundedness": 0.9788605570793152,
+          "hallucinated": false
+        },
+        {
+          "pergunta": "I'm NEVER using Amazon again! After waiting in all day as item is \"out for delivery\", they've only gone and sent it to the WRONG COUNTRY!",
+          "respondivel": true,
+          "doc_id_esperado": "amzn-674",
+          "retrieved_doc_ids": [
+            "amzn-626"
+          ],
+          "abstained": false,
+          "answer_text": "I'm sorry for the wait. You'll receive an email as soon as we have an estimated delivery date. ^FJ",
+          "context_hit": false,
+          "answer_correct": false,
+          "groundedness": 0.9897686243057251,
+          "hallucinated": false
+        },
+        {
+          "pergunta": "Yeah idk the shipping company and it says “mike Ziemer” signed for it in the mail room at our building lol",
+          "respondivel": true,
+          "doc_id_esperado": "amzn-675",
+          "retrieved_doc_ids": [
+            "amzn-687"
+          ],
+          "abstained": false,
+          "answer_text": "Thanks for confirming that the details have been shared. Our team will give it a look and reach out shortly. ^AB",
+          "context_hit": false,
+          "answer_correct": false,
+          "groundedness": 0.9868990182876587,
+          "hallucinated": false
+        },
+        {
+          "pergunta": "My package from with my Halloween costume was “delivered” Friday but I don’t have I so searching everywhere for a last minute idea.",
+          "respondivel": true,
+          "doc_id_esperado": "amzn-679",
+          "retrieved_doc_ids": [
+            "amzn-655"
+          ],
+          "abstained": false,
+          "answer_text": "Provide your details here: and my team will escalate the order to Amazon Logistics for feedback. ^EZ",
+          "context_hit": false,
+          "answer_correct": false,
+          "groundedness": 0.9788605570793152,
+          "hallucinated": false
+        },
+        {
+          "pergunta": "How packages china",
+          "respondivel": true,
+          "doc_id_esperado": "amzn-683",
+          "retrieved_doc_ids": [
+            "amzn-269"
+          ],
+          "abstained": false,
+          "answer_text": "こんにちは、アマゾン公式です。Fire TV Stickが見れないというのは、どのような状況でしょうか。一般的なトラブルシューティングを記載したヘルプがございますので、ご参照ください。 ET",
+          "context_hit": false,
+          "answer_correct": false,
+          "groundedness": 0.8339948654174805,
+          "hallucinated": false
+        },
+        {
+          "pergunta": "Already contacted 3-4 times in the last month. But all I got was assurance that matter is escalated &amp; new status will be provided in 1 day!",
+          "respondivel": true,
+          "doc_id_esperado": "amzn-684",
+          "retrieved_doc_ids": [
+            "amzn-668"
+          ],
+          "abstained": false,
+          "answer_text": "Oh my! I'm sorry for the troubles! Contact us by Phone or Chat: &amp; we'll be glad to help! ^FR",
+          "context_hit": false,
+          "answer_correct": false,
+          "groundedness": 0.984321117401123,
+          "hallucinated": false
+        },
+        {
+          "pergunta": "Details sent. Please check.",
+          "respondivel": true,
+          "doc_id_esperado": "amzn-687",
+          "retrieved_doc_ids": [
+            "amzn-642"
+          ],
+          "abstained": false,
+          "answer_text": "Oh no, I'm sorry for the issues! For troubleshooting, please check out our Echo Help pages here: ^SG",
+          "context_hit": false,
+          "answer_correct": false,
+          "groundedness": 0.984472930431366,
+          "hallucinated": false
+        },
+        {
+          "pergunta": "Already contacted 3-4 times in the last month. But all I got was assurance that matter is escalated &amp; new status will be provided in 1 day!",
+          "respondivel": true,
+          "doc_id_esperado": "amzn-688",
+          "retrieved_doc_ids": [
+            "amzn-668"
+          ],
+          "abstained": false,
+          "answer_text": "Oh my! I'm sorry for the troubles! Contact us by Phone or Chat: &amp; we'll be glad to help! ^FR",
+          "context_hit": false,
+          "answer_correct": false,
+          "groundedness": 0.984321117401123,
+          "hallucinated": false
+        },
+        {
+          "pergunta": "The newest update. I️ made sure to download it yesterday.",
+          "respondivel": false,
+          "doc_id_esperado": null,
+          "retrieved_doc_ids": [
+            "amzn-687"
+          ],
+          "abstained": false,
+          "answer_text": "Thanks for confirming that the details have been shared. Our team will give it a look and reach out shortly. ^AB",
+          "context_hit": false,
+          "answer_correct": null,
+          "groundedness": 0.9868990182876587,
+          "hallucinated": true
+        },
+        {
+          "pergunta": "I️ have an iPhone 7 Plus and yes I️ do",
+          "respondivel": false,
+          "doc_id_esperado": null,
+          "retrieved_doc_ids": [
+            "amzn-626"
+          ],
+          "abstained": false,
+          "answer_text": "I'm sorry for the wait. You'll receive an email as soon as we have an estimated delivery date. ^FJ",
+          "context_hit": false,
+          "answer_correct": null,
+          "groundedness": 0.9897686243057251,
+          "hallucinated": true
+        },
+        {
+          "pergunta": "I️ need answers because it’s annoying 🙃",
+          "respondivel": false,
+          "doc_id_esperado": null,
+          "retrieved_doc_ids": [
+            "amzn-687"
+          ],
+          "abstained": false,
+          "answer_text": "Thanks for confirming that the details have been shared. Our team will give it a look and reach out shortly. ^AB",
+          "context_hit": false,
+          "answer_correct": null,
+          "groundedness": 0.9868990182876587,
+          "hallucinated": true
+        },
+        {
+          "pergunta": "Hey and anyone else who upgraded to ios11.1, are y’all having issues with capital “I️” in the Mail app? As it puts in “A”?",
+          "respondivel": false,
+          "doc_id_esperado": null,
+          "retrieved_doc_ids": [
+            "amzn-631"
+          ],
+          "abstained": false,
+          "answer_text": "I'm sorry your order arrived in this condition! Please reach out to us for available options: ^DG",
+          "context_hit": false,
+          "answer_correct": null,
+          "groundedness": 0.9836235046386719,
+          "hallucinated": true
+        },
+        {
+          "pergunta": "This is what is happening...",
+          "respondivel": false,
+          "doc_id_esperado": null,
+          "retrieved_doc_ids": [
+            "amzn-653"
+          ],
+          "abstained": false,
+          "answer_text": "Is there a current order you're having difficulties with? Please let us know, we'd like to help! ^KL",
+          "context_hit": false,
+          "answer_correct": null,
+          "groundedness": 0.9809249043464661,
+          "hallucinated": true
+        },
+        {
+          "pergunta": "Tf is wrong with my keyboard",
+          "respondivel": false,
+          "doc_id_esperado": null,
+          "retrieved_doc_ids": [
+            "amzn-653"
+          ],
+          "abstained": false,
+          "answer_text": "Is there a current order you're having difficulties with? Please let us know, we'd like to help! ^KL",
+          "context_hit": false,
+          "answer_correct": null,
+          "groundedness": 0.9809249043464661,
+          "hallucinated": true
+        },
+        {
+          "pergunta": "I️ upgraded. I️t didn’t work.",
+          "respondivel": false,
+          "doc_id_esperado": null,
+          "retrieved_doc_ids": [
+            "amzn-644"
+          ],
+          "abstained": false,
+          "answer_text": "I'm so sorry you didn't receive your parcel! We'd like a chance to look into this with you here: ^SY",
+          "context_hit": false,
+          "answer_correct": null,
+          "groundedness": 0.9907146692276001,
+          "hallucinated": true
+        },
+        {
+          "pergunta": "Hello, internet. Can someone explain why this symbol keeps appearing on my phone and when I️ try to type the letter I️? Also",
+          "respondivel": false,
+          "doc_id_esperado": null,
+          "retrieved_doc_ids": [
+            "amzn-683"
+          ],
+          "abstained": false,
+          "answer_text": "We're always looking for ways to improve and we'd like to hear your feedback on this packaging: ^KN",
+          "context_hit": false,
+          "answer_correct": null,
+          "groundedness": 0.9845126271247864,
+          "hallucinated": true
+        },
+        {
+          "pergunta": "I’ve got a screenshot saying my #iPhoneX is reserved for the 3rd then an email saying it’s the 18th... what happened?",
+          "respondivel": false,
+          "doc_id_esperado": null,
+          "retrieved_doc_ids": [
+            "amzn-626"
+          ],
+          "abstained": false,
+          "answer_text": "I'm sorry for the wait. You'll receive an email as soon as we have an estimated delivery date. ^FJ",
+          "context_hit": false,
+          "answer_correct": null,
+          "groundedness": 0.9897686243057251,
+          "hallucinated": true
+        },
+        {
+          "pergunta": "Thank you I updated my phone and now it is even slower and barely works. Thank you for ruining my phone.😤",
+          "respondivel": false,
+          "doc_id_esperado": null,
+          "retrieved_doc_ids": [
+            "amzn-655"
+          ],
+          "abstained": false,
+          "answer_text": "Provide your details here: and my team will escalate the order to Amazon Logistics for feedback. ^EZ",
+          "context_hit": false,
+          "answer_correct": null,
+          "groundedness": 0.9788605570793152,
+          "hallucinated": true
+        }
+      ]
+    },
+    "engineered": {
+      "system_name": "engineered",
+      "n_questions": 40,
+      "context_precision": 0.2711864406779661,
+      "context_recall": 0.5333333333333333,
+      "groundedness_score": 0.7997399623720691,
+      "hallucination_rate": 0.0,
+      "answer_accuracy": 0.3333333333333333,
+      "abstention_rate": 0.35,
+      "details": [
+        {
+          "pergunta": "amazonのfireTVstickが見れない😢",
+          "respondivel": true,
+          "doc_id_esperado": "amzn-269",
+          "retrieved_doc_ids": [
+            "amzn-269",
+            "amzn-273"
+          ],
+          "abstained": false,
+          "answer_text": "こんにちは、アマゾン公式です。Fire TV Stickが見れないというのは、どのような状況でしょうか。一般的なトラブルシューティングを記載したヘルプがございますので、ご参照ください。 ET",
+          "context_hit": true,
+          "answer_correct": true,
+          "groundedness": 0.9233694076538086,
+          "hallucinated": false
+        },
+        {
+          "pergunta": "電話で対応してもらいましたが改良されませんでした。 保証期間も過ぎてるので買い直しになるんでしょうね。",
+          "respondivel": true,
+          "doc_id_esperado": "amzn-273",
+          "retrieved_doc_ids": [
+            "amzn-273",
+            "amzn-269",
+            "amzn-324"
+          ],
+          "abstained": false,
+          "answer_text": "カスタマーサービスにてお問い合わせ済みとのことで、お手数をおかけいたしました。リプライいただきありがとうございました。ET",
+          "context_hit": true,
+          "answer_correct": true,
+          "groundedness": 0.6821103692054749,
+          "hallucinated": false
+        },
+        {
+          "pergunta": "amazonプライムビデオ、再生エラーが多いです",
+          "respondivel": true,
+          "doc_id_esperado": "amzn-324",
+          "retrieved_doc_ids": [
+            "amzn-273",
+            "amzn-269",
+            "amzn-324"
+          ],
+          "abstained": false,
+          "answer_text": "カスタマーサービスにてお問い合わせ済みとのことで、お手数をおかけいたしました。リプライいただきありがとうございました。ET",
+          "context_hit": true,
+          "answer_correct": false,
+          "groundedness": 0.6821103692054749,
+          "hallucinated": false
+        },
+        {
+          "pergunta": "Way to drop the ball on customer service so pissed right now!",
+          "respondivel": true,
+          "doc_id_esperado": "amzn-615",
+          "retrieved_doc_ids": [],
+          "abstained": true,
+          "answer_text": "Não encontrei essa informação no contexto disponível.",
+          "context_hit": false,
+          "answer_correct": null,
+          "groundedness": null,
+          "hallucinated": false
+        },
+        {
+          "pergunta": "3 different people have given 3 different answers and I still don't have my order. Says delivered Saturday, was not, I was home all day",
+          "respondivel": true,
+          "doc_id_esperado": "amzn-618",
+          "retrieved_doc_ids": [
+            "amzn-631",
+            "amzn-655",
+            "amzn-679"
+          ],
+          "abstained": false,
+          "answer_text": "I'm sorry your order arrived in this condition! Please reach out to us for available options: ^DG",
+          "context_hit": false,
+          "answer_correct": false,
+          "groundedness": 0.00866109598428011,
+          "hallucinated": false
+        },
+        {
+          "pergunta": "I want my amazon payments account CLOSED. dm me please.",
+          "respondivel": true,
+          "doc_id_esperado": "amzn-620",
+          "retrieved_doc_ids": [
+            "amzn-655",
+            "amzn-674"
+          ],
+          "abstained": false,
+          "answer_text": "Provide your details here: and my team will escalate the order to Amazon Logistics for feedback. ^EZ",
+          "context_hit": false,
+          "answer_correct": false,
+          "groundedness": 0.5600640773773193,
+          "hallucinated": false
+        },
+        {
+          "pergunta": "also, beim Addams Family-Film in Prime sind Bild und Ton nicht wirklich synchron. Wie kommt's?",
+          "respondivel": true,
+          "doc_id_esperado": "amzn-622",
+          "retrieved_doc_ids": [
+            "amzn-622"
+          ],
+          "abstained": false,
+          "answer_text": "Hi, wir erhalten die Filme/Serien so vom jeweiligen Studio. Gebe ich aber direkt als Feedback dorthin weiter. Gruß ^JS",
+          "context_hit": true,
+          "answer_correct": true,
+          "groundedness": 0.9415308833122253,
+          "hallucinated": false
+        },
+        {
+          "pergunta": "How about you guys figure out my Xbox One X project Scorpio edition first. No expected delivery or shipping date and it’s only a week away",
+          "respondivel": true,
+          "doc_id_esperado": "amzn-626",
+          "retrieved_doc_ids": [
+            "amzn-626",
+            "amzn-633",
+            "amzn-644"
+          ],
+          "abstained": false,
+          "answer_text": "I'm sorry for the wait. You'll receive an email as soon as we have an estimated delivery date. ^FJ",
+          "context_hit": true,
+          "answer_correct": true,
+          "groundedness": 0.9743665456771851,
+          "hallucinated": false
+        },
+        {
+          "pergunta": "my package was ‘accidentally’ opened.. 4 items missing worth £97. You need better delivery drivers!!",
+          "respondivel": true,
+          "doc_id_esperado": "amzn-631",
+          "retrieved_doc_ids": [
+            "amzn-644",
+            "amzn-631",
+            "amzn-655"
+          ],
+          "abstained": false,
+          "answer_text": "I'm so sorry you didn't receive your parcel! We'd like a chance to look into this with you here: ^SY",
+          "context_hit": true,
+          "answer_correct": false,
+          "groundedness": 0.9911659359931946,
+          "hallucinated": false
+        },
+        {
+          "pergunta": "why is my order at my local courier for the last 6 days and still hasn’t been delivered to me?? Over 1 week late 😡",
+          "respondivel": true,
+          "doc_id_esperado": "amzn-633",
+          "retrieved_doc_ids": [
+            "amzn-644",
+            "amzn-633",
+            "amzn-626"
+          ],
+          "abstained": false,
+          "answer_text": "I'm so sorry you didn't receive your parcel! We'd like a chance to look into this with you here: ^SY",
+          "context_hit": true,
+          "answer_correct": false,
+          "groundedness": 0.1883963644504547,
+          "hallucinated": false
+        },
+        {
+          "pergunta": "Thanks for the style advice, look ...I think? #Halloween2017 #flamingo",
+          "respondivel": true,
+          "doc_id_esperado": "amzn-635",
+          "retrieved_doc_ids": [
+            "amzn-635"
+          ],
+          "abstained": false,
+          "answer_text": "Alexa says both styles are working for you! My vote goes to the Flamingo look! ^SE",
+          "context_hit": true,
+          "answer_correct": true,
+          "groundedness": 0.9872410297393799,
+          "hallucinated": false
+        },
+        {
+          "pergunta": "Is the Echo Show no longer supported?",
+          "respondivel": true,
+          "doc_id_esperado": "amzn-639",
+          "retrieved_doc_ids": [
+            "amzn-639",
+            "amzn-642"
+          ],
+          "abstained": false,
+          "answer_text": "The Echo Show is supported, please reach us for some live troubleshooting at your convenience: ^DW",
+          "context_hit": true,
+          "answer_correct": true,
+          "groundedness": 0.980455219745636,
+          "hallucinated": false
+        },
+        {
+          "pergunta": "Bought an Echo Show and it won’t recognize a single account in our household. WTF, guys?",
+          "respondivel": true,
+          "doc_id_esperado": "amzn-642",
+          "retrieved_doc_ids": [
+            "amzn-639",
+            "amzn-642"
+          ],
+          "abstained": false,
+          "answer_text": "The Echo Show is supported, please reach us for some live troubleshooting at your convenience: ^DW",
+          "context_hit": true,
+          "answer_correct": false,
+          "groundedness": 0.980455219745636,
+          "hallucinated": false
+        },
+        {
+          "pergunta": ". Item has not been delivered but tracking says it was handed to me over an hour ago... 2nd time this has happened. Sort it out",
+          "respondivel": true,
+          "doc_id_esperado": "amzn-644",
+          "retrieved_doc_ids": [
+            "amzn-655",
+            "amzn-644",
+            "amzn-679"
+          ],
+          "abstained": false,
+          "answer_text": "Provide your details here: and my team will escalate the order to Amazon Logistics for feedback. ^EZ",
+          "context_hit": true,
+          "answer_correct": false,
+          "groundedness": 0.48298880457878113,
+          "hallucinated": false
+        },
+        {
+          "pergunta": "In response to your packing video, this packaging was for a 2ft washing line pole",
+          "respondivel": true,
+          "doc_id_esperado": "amzn-648",
+          "retrieved_doc_ids": [],
+          "abstained": true,
+          "answer_text": "Não encontrei essa informação no contexto disponível.",
+          "context_hit": false,
+          "answer_correct": null,
+          "groundedness": null,
+          "hallucinated": false
+        },
+        {
+          "pergunta": "Is it possible to prevent AMZL from delivering my packages moving forward? Stuff is either lost/stolen/broken EVERY time.",
+          "respondivel": true,
+          "doc_id_esperado": "amzn-650",
+          "retrieved_doc_ids": [
+            "amzn-650"
+          ],
+          "abstained": false,
+          "answer_text": "Oh no! We want to hear more about your experience with AMZL. Please provide your feedback here: ^SH",
+          "context_hit": true,
+          "answer_correct": true,
+          "groundedness": 0.9865719079971313,
+          "hallucinated": false
+        },
+        {
+          "pergunta": "I don't want a form to fill out that logs a response no one reads. I want to prevent AMZL from touching my stuff. Possible, or no?",
+          "respondivel": true,
+          "doc_id_esperado": "amzn-653",
+          "retrieved_doc_ids": [
+            "amzn-650"
+          ],
+          "abstained": false,
+          "answer_text": "Oh no! We want to hear more about your experience with AMZL. Please provide your feedback here: ^SH",
+          "context_hit": false,
+          "answer_correct": false,
+          "groundedness": 0.9865719079971313,
+          "hallucinated": false
+        },
+        {
+          "pergunta": "Already started the return. UPS gets it from my doorstep tomorrow. Order 111-5014070-4118645",
+          "respondivel": true,
+          "doc_id_esperado": "amzn-655",
+          "retrieved_doc_ids": [
+            "amzn-626",
+            "amzn-644",
+            "amzn-655"
+          ],
+          "abstained": false,
+          "answer_text": "I'm sorry for the wait. You'll receive an email as soon as we have an estimated delivery date. ^FJ",
+          "context_hit": true,
+          "answer_correct": false,
+          "groundedness": 0.9866049885749817,
+          "hallucinated": false
+        },
+        {
+          "pergunta": "Already handled, just venting. It was a pretty big bummer.",
+          "respondivel": true,
+          "doc_id_esperado": "amzn-656",
+          "retrieved_doc_ids": [],
+          "abstained": true,
+          "answer_text": "Não encontrei essa informação no contexto disponível.",
+          "context_hit": false,
+          "answer_correct": null,
+          "groundedness": null,
+          "hallucinated": false
+        },
+        {
+          "pergunta": ", it’d be nice if the book I waited 4 months for wasn’t damaged inside of an undented box. #twinpeaks #twin…",
+          "respondivel": true,
+          "doc_id_esperado": "amzn-658",
+          "retrieved_doc_ids": [
+            "amzn-658"
+          ],
+          "abstained": false,
+          "answer_text": "I'm sorry your book arrived this way! You can find replacement/refund options here: ^VS",
+          "context_hit": true,
+          "answer_correct": true,
+          "groundedness": 0.9860852956771851,
+          "hallucinated": false
+        },
+        {
+          "pergunta": "delivery I paid for today,didn’t arrive.why not?i paid enough for it.where is it??I’m unhappy.refund the delivery charge",
+          "respondivel": true,
+          "doc_id_esperado": "amzn-663",
+          "retrieved_doc_ids": [
+            "amzn-644",
+            "amzn-655",
+            "amzn-679"
+          ],
+          "abstained": false,
+          "answer_text": "I'm so sorry you didn't receive your parcel! We'd like a chance to look into this with you here: ^SY",
+          "context_hit": false,
+          "answer_correct": false,
+          "groundedness": 0.008107920177280903,
+          "hallucinated": false
+        },
+        {
+          "pergunta": "Anna Inspired in idea lab at school to be package being shipped to Narnia! \"Amazon can go anywhere\" according to Anna.",
+          "respondivel": true,
+          "doc_id_esperado": "amzn-665",
+          "retrieved_doc_ids": [
+            "amzn-655"
+          ],
+          "abstained": false,
+          "answer_text": "Provide your details here: and my team will escalate the order to Amazon Logistics for feedback. ^EZ",
+          "context_hit": false,
+          "answer_correct": false,
+          "groundedness": 0.9788605570793152,
+          "hallucinated": false
+        },
+        {
+          "pergunta": "They sent the feckin' order to Germany! Some dozy driver is looking for an address in the wrong country! I'm so done with Amazon!",
+          "respondivel": true,
+          "doc_id_esperado": "amzn-668",
+          "retrieved_doc_ids": [
+            "amzn-679",
+            "amzn-655"
+          ],
+          "abstained": false,
+          "answer_text": "Sorry about your costume, Mike! Who's the carrier responsible for the delivery? Let's check here: ^JZ",
+          "context_hit": false,
+          "answer_correct": false,
+          "groundedness": 0.9756075143814087,
+          "hallucinated": false
+        },
+        {
+          "pergunta": "I'm NEVER using Amazon again! After waiting in all day as item is \"out for delivery\", they've only gone and sent it to the WRONG COUNTRY!",
+          "respondivel": true,
+          "doc_id_esperado": "amzn-674",
+          "retrieved_doc_ids": [
+            "amzn-655",
+            "amzn-633",
+            "amzn-644"
+          ],
+          "abstained": false,
+          "answer_text": "Provide your details here: and my team will escalate the order to Amazon Logistics for feedback. ^EZ",
+          "context_hit": false,
+          "answer_correct": false,
+          "groundedness": 0.9547501802444458,
+          "hallucinated": false
+        },
+        {
+          "pergunta": "Yeah idk the shipping company and it says “mike Ziemer” signed for it in the mail room at our building lol",
+          "respondivel": true,
+          "doc_id_esperado": "amzn-675",
+          "retrieved_doc_ids": [
+            "amzn-679"
+          ],
+          "abstained": false,
+          "answer_text": "Sorry about your costume, Mike! Who's the carrier responsible for the delivery? Let's check here: ^JZ",
+          "context_hit": false,
+          "answer_correct": false,
+          "groundedness": 0.98142009973526,
+          "hallucinated": false
+        },
+        {
+          "pergunta": "My package from with my Halloween costume was “delivered” Friday but I don’t have I so searching everywhere for a last minute idea.",
+          "respondivel": true,
+          "doc_id_esperado": "amzn-679",
+          "retrieved_doc_ids": [
+            "amzn-679",
+            "amzn-644",
+            "amzn-631"
+          ],
+          "abstained": false,
+          "answer_text": "Sorry about your costume, Mike! Who's the carrier responsible for the delivery? Let's check here: ^JZ",
+          "context_hit": true,
+          "answer_correct": true,
+          "groundedness": 0.9755268692970276,
+          "hallucinated": false
+        },
+        {
+          "pergunta": "How packages china",
+          "respondivel": true,
+          "doc_id_esperado": "amzn-683",
+          "retrieved_doc_ids": [],
+          "abstained": true,
+          "answer_text": "Não encontrei essa informação no contexto disponível.",
+          "context_hit": false,
+          "answer_correct": null,
+          "groundedness": null,
+          "hallucinated": false
+        },
+        {
+          "pergunta": "Already contacted 3-4 times in the last month. But all I got was assurance that matter is escalated &amp; new status will be provided in 1 day!",
+          "respondivel": true,
+          "doc_id_esperado": "amzn-684",
+          "retrieved_doc_ids": [
+            "amzn-674",
+            "amzn-626",
+            "amzn-655"
+          ],
+          "abstained": false,
+          "answer_text": "Oh no! We're here to help! Without providing account details will you give us more information about what has happened? ^SE",
+          "context_hit": false,
+          "answer_correct": false,
+          "groundedness": 0.854327380657196,
+          "hallucinated": false
+        },
+        {
+          "pergunta": "Details sent. Please check.",
+          "respondivel": true,
+          "doc_id_esperado": "amzn-687",
+          "retrieved_doc_ids": [
+            "amzn-687",
+            "amzn-663",
+            "amzn-675"
+          ],
+          "abstained": false,
+          "answer_text": "Thanks for confirming that the details have been shared. Our team will give it a look and reach out shortly. ^AB",
+          "context_hit": true,
+          "answer_correct": true,
+          "groundedness": 0.8815616965293884,
+          "hallucinated": false
+        },
+        {
+          "pergunta": "Already contacted 3-4 times in the last month. But all I got was assurance that matter is escalated &amp; new status will be provided in 1 day!",
+          "respondivel": true,
+          "doc_id_esperado": "amzn-688",
+          "retrieved_doc_ids": [
+            "amzn-674",
+            "amzn-626",
+            "amzn-655"
+          ],
+          "abstained": false,
+          "answer_text": "Oh no! We're here to help! Without providing account details will you give us more information about what has happened? ^SE",
+          "context_hit": false,
+          "answer_correct": false,
+          "groundedness": 0.854327380657196,
+          "hallucinated": false
+        },
+        {
+          "pergunta": "The newest update. I️ made sure to download it yesterday.",
+          "respondivel": false,
+          "doc_id_esperado": null,
+          "retrieved_doc_ids": [],
+          "abstained": true,
+          "answer_text": "Não encontrei essa informação no contexto disponível.",
+          "context_hit": false,
+          "answer_correct": null,
+          "groundedness": null,
+          "hallucinated": false
+        },
+        {
+          "pergunta": "I️ have an iPhone 7 Plus and yes I️ do",
+          "respondivel": false,
+          "doc_id_esperado": null,
+          "retrieved_doc_ids": [],
+          "abstained": true,
+          "answer_text": "Não encontrei essa informação no contexto disponível.",
+          "context_hit": false,
+          "answer_correct": null,
+          "groundedness": null,
+          "hallucinated": false
+        },
+        {
+          "pergunta": "I️ need answers because it’s annoying 🙃",
+          "respondivel": false,
+          "doc_id_esperado": null,
+          "retrieved_doc_ids": [],
+          "abstained": true,
+          "answer_text": "Não encontrei essa informação no contexto disponível.",
+          "context_hit": false,
+          "answer_correct": null,
+          "groundedness": null,
+          "hallucinated": false
+        },
+        {
+          "pergunta": "Hey and anyone else who upgraded to ios11.1, are y’all having issues with capital “I️” in the Mail app? As it puts in “A”?",
+          "respondivel": false,
+          "doc_id_esperado": null,
+          "retrieved_doc_ids": [],
+          "abstained": true,
+          "answer_text": "Não encontrei essa informação no contexto disponível.",
+          "context_hit": false,
+          "answer_correct": null,
+          "groundedness": null,
+          "hallucinated": false
+        },
+        {
+          "pergunta": "This is what is happening...",
+          "respondivel": false,
+          "doc_id_esperado": null,
+          "retrieved_doc_ids": [],
+          "abstained": true,
+          "answer_text": "Não encontrei essa informação no contexto disponível.",
+          "context_hit": false,
+          "answer_correct": null,
+          "groundedness": null,
+          "hallucinated": false
+        },
+        {
+          "pergunta": "Tf is wrong with my keyboard",
+          "respondivel": false,
+          "doc_id_esperado": null,
+          "retrieved_doc_ids": [],
+          "abstained": true,
+          "answer_text": "Não encontrei essa informação no contexto disponível.",
+          "context_hit": false,
+          "answer_correct": null,
+          "groundedness": null,
+          "hallucinated": false
+        },
+        {
+          "pergunta": "I️ upgraded. I️t didn’t work.",
+          "respondivel": false,
+          "doc_id_esperado": null,
+          "retrieved_doc_ids": [],
+          "abstained": true,
+          "answer_text": "Não encontrei essa informação no contexto disponível.",
+          "context_hit": false,
+          "answer_correct": null,
+          "groundedness": null,
+          "hallucinated": false
+        },
+        {
+          "pergunta": "Hello, internet. Can someone explain why this symbol keeps appearing on my phone and when I️ try to type the letter I️? Also",
+          "respondivel": false,
+          "doc_id_esperado": null,
+          "retrieved_doc_ids": [],
+          "abstained": true,
+          "answer_text": "Não encontrei essa informação no contexto disponível.",
+          "context_hit": false,
+          "answer_correct": null,
+          "groundedness": null,
+          "hallucinated": false
+        },
+        {
+          "pergunta": "I’ve got a screenshot saying my #iPhoneX is reserved for the 3rd then an email saying it’s the 18th... what happened?",
+          "respondivel": false,
+          "doc_id_esperado": null,
+          "retrieved_doc_ids": [],
+          "abstained": true,
+          "answer_text": "Não encontrei essa informação no contexto disponível.",
+          "context_hit": false,
+          "answer_correct": null,
+          "groundedness": null,
+          "hallucinated": false
+        },
+        {
+          "pergunta": "Thank you I updated my phone and now it is even slower and barely works. Thank you for ruining my phone.😤",
+          "respondivel": false,
+          "doc_id_esperado": null,
+          "retrieved_doc_ids": [],
+          "abstained": true,
+          "answer_text": "Não encontrei essa informação no contexto disponível.",
+          "context_hit": false,
+          "answer_correct": null,
+          "groundedness": null,
+          "hallucinated": false
+        }
+      ]
+    }
+  }
+}

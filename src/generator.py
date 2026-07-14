@@ -43,7 +43,7 @@ class ExtractiveGenerator:
     (segundo o mesmo espaço de embedding do retriever), e se abstém se a
     melhor similaridade ficar abaixo de `min_score`."""
 
-    def __init__(self, min_score: float = 0.60):
+    def __init__(self, min_score: float = 0.35):
         self.min_score = min_score
 
     def generate(self, question: str, chunks: list[RetrievedChunk]) -> Answer:

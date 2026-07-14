@@ -1,5 +1,10 @@
 # Spec de Arquitetura — RAG Trust Layer
 
+**Atualizada em 2026-07-11** — trocado corpus sintético (políticas de
+empresa fictícia) por dado real (conversas de suporte reais no Twitter,
+marca AmazonHelp), por pedido explícito do usuário. Ver `CLAUDE.md` pra
+decisão completa.
+
 ## Problema que o case study demonstra
 
 Empresas que adotaram RAG em 2024-2025 estão descobrindo em 2026 que o
@@ -13,10 +18,10 @@ groundedness.
 
 ```
 src/
-├── corpus.py        # gera corpus sintético determinístico (seed fixa)
-├── eval_set.py       # gera perguntas com gabarito: respondíveis (com doc
-│                      # de suporte conhecido) e não-respondíveis (armadilha
-│                      # de alucinação — resposta não existe no corpus)
+├── real_corpus.py    # carrega e filtra conversas reais de suporte (marca
+│                      # AmazonHelp) em corpus + eval set: perguntas
+│                      # respondíveis (com resposta real como gabarito) e
+│                      # armadilha (pergunta real de cliente pra outra marca)
 ├── retriever.py      # NaiveRetriever (top-1 documento inteiro, TF-IDF) e
 │                      # EngineeredRetriever (chunking + embedding + top-k
 │                      # + limiar mínimo de similaridade)
@@ -50,15 +55,15 @@ Qualquer pipeline de RAG real (LangChain, LlamaIndex, implementação própria)
 pode ser avaliado pelo harness desde que implemente essa interface — é
 literalmente o "trust layer": não é acoplado à implementação de RAG usada.
 
-## Dataset sintético
+## Dataset real
 
-- ~40 documentos curtos (políticas/FAQ de uma empresa fictícia — RH, TI,
-  financeiro), gerados programaticamente com fatos determinísticos
-  (ex: "o prazo de reembolso é de 15 dias úteis")
-- ~30 perguntas respondíveis, cada uma com o `doc_id` de suporte conhecido e
-  a resposta esperada
-- ~10 perguntas "armadilha", sobre fatos que não existem no corpus —
-  servem pra medir taxa de alucinação (um sistema correto deve abster-se)
+- 30 documentos: respostas reais e substantivas da AmazonHelp (suporte real
+  da Amazon no Twitter) a clientes reais, deduplicadas — ver `data/README.md`
+- 30 perguntas respondíveis: a pergunta real do cliente correspondente a
+  cada documento, com a resposta real da Amazon como gabarito
+- 10 perguntas "armadilha": perguntas reais de clientes endereçadas a uma
+  marca DIFERENTE (AppleSupport) — sem relação genuína com o suporte da
+  Amazon, servem pra medir taxa de alucinação
 
 ## Métricas (definições exatas usadas no código)
 
